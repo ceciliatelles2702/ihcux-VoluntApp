@@ -1,0 +1,8 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+body {
+  background-color: #0F172A;
+  background: linear-gradient(135deg, #0F172A, #1E3A8A, #22C55E);
+}
